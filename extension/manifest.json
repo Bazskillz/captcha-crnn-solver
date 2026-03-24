@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Captcha Auto-Solver",
+  "version": "1.1",
+  "description": "Automatically solves captchas using local CRNN model (queued, one at a time)",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:8765/*",
+    "http://127.0.0.1:8765/*",
+    "*://*.example.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.example.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon.png"
+  }
+}

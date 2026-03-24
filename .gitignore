@@ -1,0 +1,41 @@
+# Model weights
+*.pth
+*.pt
+*.onnx
+
+# Training data
+*.png
+*.jpg
+*.jpeg
+!examples/*.png
+!extension/icon.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training artifacts
+training_history.png
+visualization.png
